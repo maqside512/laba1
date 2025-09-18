@@ -1,0 +1,2 @@
+Cecropin	Homo	sapiens	8ATA3TCGC4TC5ATTGTCAGATGAGAG6AT4A
+Alcohol	dehydrogenase	Danio	rerio	11V2G3A
